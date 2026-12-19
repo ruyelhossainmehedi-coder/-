@@ -1,0 +1,6 @@
+{
+  "name": "মিঃখাতুন একাডেমি | MKA Official Portal",
+  "description": "মিঃখাতুন একাডেমি-র অফিসিয়াল একাডেমিক পোর্টাল — নোটিশ ও ক্লাস রুটিন, ফলাফল অনুসন্ধান, অনলাইন ভর্তি এবং শিক্ষক কন্ট্রোল প্যানেল।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

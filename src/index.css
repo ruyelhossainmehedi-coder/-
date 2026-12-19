@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Anek Bangla", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-sans: "Noto Sans Bengali", "Anek Bangla", system-ui, sans-serif;
+  --color-academy-green: #15803d;
+  --color-academy-green-dark: #116a32;
+  --color-academy-canvas: #f6f8f6;
+  --color-academy-surface: #ffffff;
+  --color-academy-ink: #17211b;
+  --color-academy-muted: #526258;
+  --color-academy-border: #e2e8e4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-academy-canvas);
+    color: var(--color-academy-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+@keyframes mka-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.mka-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: mka-marquee 32s linear infinite;
+}
+
+.mka-marquee-wrap:hover .mka-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mka-marquee-track {
+    animation: none;
+    transform: none;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
